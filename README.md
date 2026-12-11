@@ -89,6 +89,14 @@ I'm an engineering student focused on **RTL design, digital IC design, and ASIC 
       <sub>C · Data Structures · Problem Solving · Console Projects</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🧩 <a href="https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges">50 RTL Design Challenges</a></h3>
+      <p>A structured set of 50 Verilog-2001 challenges progressing from combinational logic toward advanced sequential systems. The repository emphasizes specification analysis, independent RTL implementation, self-checking testbenches, simulation, waveform inspection, debugging, and documented verification. Project 01 is currently in progress; challenges are marked complete only after review.</p>
+      <p><img src="https://img.shields.io/badge/Focus-RTL%20Design%20%26%20Verification-7C3AED?style=flat-square" alt="RTL design and verification" /></p>
+      <sub>Verilog-2001 · Icarus Verilog · VVP · Verilator · GTKWave</sub>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -161,13 +169,13 @@ Progress bars represent **estimated milestone completion**, not professional pro
     </tr>
     <tr>
       <td><strong>02 · Sequential RTL & SystemVerilog</strong><br /><sub>Current focus</sub></td>
-      <td><img src="https://geps.dev/progress/50" alt="50 percent complete" width="120" /></td>
-      <td>Implemented and simulated DFF with asynchronous reset, TFF, JK FF, and SR FF. Currently building a parameterized 4-bit SISO shift register; next focus is stronger SystemVerilog and Verilator workflow.</td>
+      <td><img src="https://geps.dev/progress/65" alt="65 percent complete" width="120" /></td>
+      <td>Implemented and simulated DFF with asynchronous reset, TFF, JK FF, and SR FF. Studied FSM design using Mealy and Moore architectures, including overlapping and non-overlapping sequence detection, and practised writing Verilog RTL and testbenches. A parameterized SISO shift register is also in progress. FSM practice has not yet been published to GitHub.</td>
     </tr>
     <tr>
       <td><strong>03 · Python Verification & Cocotb</strong></td>
-      <td><img src="https://geps.dev/progress/20" alt="20 percent complete" width="120" /></td>
-      <td>Cocotb testbenches have exercised the DFF, TFF, JK FF, and SR FF designs. Next focus is more reusable self-checking tests, corner cases, and regression workflow.</td>
+      <td><img src="https://geps.dev/progress/25" alt="25 percent complete" width="120" /></td>
+      <td>Cocotb testbenches have exercised the DFF, TFF, JK FF, and SR FF designs. Also practising Verilog testbench development for Mealy and Moore sequence detectors; these FSM exercises are not yet published. Next focus is reusable self-checking tests, corner cases, and regression workflow.</td>
     </tr>
     <tr>
       <td><strong>04 · Synthesis, STA & Physical Design</strong></td>

@@ -70,7 +70,7 @@ I'm an engineering student focused on **RTL design, digital IC design, and ASIC 
     </td>
     <td width="50%" valign="top">
       <h3>🔌 <a href="https://github.com/CodeWithOmsai77/Verilog-Fundamentals">Verilog Fundamentals</a></h3>
-      <p>A practical collection of digital logic and RTL exercises covering combinational circuits, hierarchical designs, encoders, decoders, multiplexers, demultiplexers, and sequential logic.</p>
+      <p>A practical collection of digital logic and RTL exercises covering combinational circuits, hierarchical designs, encoders, decoders, multiplexers, demultiplexers, flip-flops, counters, shift registers, and finite state machines. FSM projects include Mealy and Moore 101 sequence detectors and a Mealy 1101 sequence detector, with RTL and simulation testbenches.</p>
       <p><img src="https://img.shields.io/badge/Focus-Digital%20Logic%20%26%20RTL-2563EB?style=flat-square" alt="Digital logic and RTL" /></p>
       <sub>Verilog · SystemVerilog · Icarus Verilog · Verilator · GTKWave</sub>
     </td>
@@ -170,7 +170,7 @@ I'm an engineering student focused on **RTL design, digital IC design, and ASIC 
     <tr>
       <td><strong>02 · Sequential RTL &amp; SystemVerilog</strong><br /><sub>Active Focus</sub></td>
       <td><img src="https://img.shields.io/badge/85%25-In%20Progress-2563EB?style=flat-square" alt="85% complete" /></td>
-      <td><strong>Done:</strong> Flip-Flops, Johnson Counter, SISO Shift Register, Mealy/Moore FSMs.<br /><strong>Next:</strong> Parameterized designs &amp; SystemVerilog constructs.</td>
+      <td><strong>Done:</strong> Flip-Flops, Johnson Counter, SISO Shift Register, Mealy 101 and 1101 sequence detectors, and Moore 101 sequence detector.<br /><strong>Next:</strong> More FSM patterns, parameterized designs &amp; SystemVerilog constructs.</td>
     </tr>
     <tr>
       <td><strong>03 · Verification &amp; Cocotb</strong><br /><sub>Active Focus</sub></td>

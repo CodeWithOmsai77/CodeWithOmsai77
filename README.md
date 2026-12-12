@@ -147,48 +147,50 @@ I'm an engineering student focused on **RTL design, digital IC design, and ASIC 
 ## 📊 Engineering Progress
 
 <p align="left">
-  <img src="https://img.shields.io/badge/ROADMAP-5%20PHASES-0F172A?style=for-the-badge" alt="Five-phase roadmap" />
-  <img src="https://img.shields.io/badge/FOCUS-RTL%20%2B%20VERIFICATION-0E7490?style=for-the-badge" alt="RTL and verification focus" />
+  <img src="https://shields.io" alt="Five-phase roadmap" />
+  <img src="https://shields.io" alt="RTL and verification focus" />
 </p>
 
-Progress bars represent **estimated milestone completion**, not professional proficiency. The full checklist and project evidence are maintained in the [Progress Tracker](https://github.com/CodeWithOmsai77/Progress-Tracker).
+> Milestones track verified implementation progress in [Verilog-Fundamentals](https://github.com) and [Progress-Tracker](https://github.com).
 
 <table>
   <thead>
     <tr>
       <th>Phase</th>
-      <th>Milestone Progress</th>
-      <th>Current Evidence / Next Focus</th>
+      <th>Progress</th>
+      <th>Key Milestones</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>01 · Combinational RTL</strong><br /><sub>Foundation milestone</sub></td>
-      <td><img src="https://geps.dev/progress/100" alt="100 percent complete" width="120" /></td>
-      <td>Gates, MUX/DEMUX, encoders, decoders, and hierarchical designs in <a href="https://github.com/CodeWithOmsai77/Verilog-Fundamentals">Verilog-Fundamentals</a>.</td>
+      <td><strong>01 · Combinational RTL</strong><br /><sub>Completed</sub></td>
+      <td><img src="https://geps.dev" alt="100% complete" width="120" /></td>
+      <td><strong>Done:</strong> Hierarchical MUX/DEMUX, Decoders, Priority Encoders, 4-bit Ripple Carry Adder, 4-bit ALU.</td>
     </tr>
     <tr>
-      <td><strong>02 · Sequential RTL & SystemVerilog</strong><br /><sub>Current focus</sub></td>
-      <td><img src="https://geps.dev/progress/65" alt="65 percent complete" width="120" /></td>
-      <td>Implemented and simulated DFF with asynchronous reset, TFF, JK FF, and SR FF. Studied FSM design using Mealy and Moore architectures, including overlapping and non-overlapping sequence detection, and practised writing Verilog RTL and testbenches. A parameterized SISO shift register is also in progress. FSM practice has not yet been published to GitHub.</td>
+      <td><strong>02 · Sequential RTL & SystemVerilog</strong><br /><sub>Active Focus</sub></td>
+      <td><img src="https://geps.dev" alt="85% complete" width="120" /></td>
+      <td><strong>Done:</strong> Flip-Flops, Johnson Counter, SISO Shift Register, Mealy/Moore 101 FSMs.<br /><strong>Next:</strong> Parameterized designs & SystemVerilog constructs.</td>
     </tr>
     <tr>
-      <td><strong>03 · Python Verification & Cocotb</strong></td>
-      <td><img src="https://geps.dev/progress/25" alt="25 percent complete" width="120" /></td>
-      <td>Cocotb testbenches have exercised the DFF, TFF, JK FF, and SR FF designs. Also practising Verilog testbench development for Mealy and Moore sequence detectors; these FSM exercises are not yet published. Next focus is reusable self-checking tests, corner cases, and regression workflow.</td>
+      <td><strong>03 · Verification & Cocotb</strong><br /><sub>Active Focus</sub></td>
+      <td><img src="https://geps.dev" alt="45% complete" width="120" /></td>
+      <td><strong>Done:</strong> Self-checking Verilog testbenches (512-vector exhaustive checks), Verilator linting, basic Cocotb.<br /><strong>Next:</strong> Scoreboards & constrained-random verification.</td>
     </tr>
     <tr>
-      <td><strong>04 · Synthesis, STA & Physical Design</strong></td>
-      <td><img src="https://geps.dev/progress/20" alt="20 percent complete" width="120" /></td>
-      <td>Completed an introductory 6-to-64 decoder RTL-to-GDSII flow and explored synthesis/physical-design stages for sequential designs. Next focus is reliable end-to-end runs, constraints, report analysis, and timing checks.</td>
+      <td><strong>04 · Synthesis, STA & Physical Flow</strong></td>
+      <td><img src="https://geps.dev" alt="25% complete" width="120" /></td>
+      <td><strong>Done:</strong> Introductory 6-to-64 decoder RTL-to-GDSII run (Yosys + OpenROAD on Nangate45).<br /><strong>Next:</strong> Standalone synthesis, SDC constraints & OpenSTA reports.</td>
     </tr>
     <tr>
-      <td><strong>05 · Advanced RTL & Architecture</strong></td>
-      <td><img src="https://geps.dev/progress/0" alt="0 percent complete" width="120" /></td>
-      <td>Planned milestones: FSMs, ALU, FIFO/UART, followed later by CPU and RISC-V concepts.</td>
+      <td><strong>05 · Subsystems & Architecture</strong></td>
+      <td><img src="https://geps.dev" alt="10% complete" width="120" /></td>
+      <td><strong>Next:</strong> Synchronous/Async FIFO, UART/SPI controllers, APB interface, and RISC-V datapath blocks.</td>
     </tr>
   </tbody>
 </table>
+
+
 
 <sub>Optional later interests—embedded systems, PCB design, robotics, and computer vision—remain outside the primary RTL/ASIC roadmap.</sub>
 ---

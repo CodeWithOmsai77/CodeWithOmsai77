@@ -127,7 +127,7 @@ I'm an engineering student focused on **RTL design, digital IC design, and ASIC 
         <img src="https://img.shields.io/badge/OpenROAD-ORFS%20Practice-008CBA?style=flat-square" alt="OpenROAD" />
         <img src="https://img.shields.io/badge/Nangate45-Standard%20Cell%20Platform-64748B?style=flat-square" alt="Nangate45" />
         <img src="https://img.shields.io/badge/Docker-EDA%20Environment-2496ED?style=flat-square&logo=docker" alt="Docker" />
-        <img src="https://img.shields.io/badge/Xilinx%20Vivado-FPGA%20Design- E01F27?style=flat-square&logo=amd" alt="Xilinx Vivado" />
+        <img src="https://img.shields.io/badge/Xilinx%20Vivado-FPGA%20Design-E01F27?style=flat-square&logo=amd" alt="Xilinx Vivado" />
       </p>
       <h3>💻 Software & Workflow</h3>
       <p>
@@ -147,11 +147,11 @@ I'm an engineering student focused on **RTL design, digital IC design, and ASIC 
 ## 📊 Engineering Progress
 
 <p align="left">
-  <img src="https://shields.io" alt="Five-phase roadmap" />
-  <img src="https://shields.io" alt="RTL and verification focus" />
+  <img src="https://img.shields.io/badge/ROADMAP-5%20PHASES-0F172A?style=for-the-badge" alt="Five-phase engineering roadmap" />
+  <img src="https://img.shields.io/badge/PRIMARY%20FOCUS-RTL%20%26%20VERIFICATION-0891B2?style=for-the-badge" alt="RTL and verification focus" />
 </p>
 
-> Milestones track verified implementation progress in [Verilog-Fundamentals](https://github.com) and [Progress-Tracker](https://github.com).
+> Milestones track verified implementation progress in [Verilog-Fundamentals](https://github.com/CodeWithOmsai77/Verilog-Fundamentals). Progress is based on completed implementation and verification work.
 
 <table>
   <thead>
@@ -164,35 +164,34 @@ I'm an engineering student focused on **RTL design, digital IC design, and ASIC 
   <tbody>
     <tr>
       <td><strong>01 · Combinational RTL</strong><br /><sub>Completed</sub></td>
-      <td><img src="https://geps.dev" alt="100% complete" width="120" /></td>
+      <td><img src="https://img.shields.io/badge/100%25-Complete-16A34A?style=flat-square" alt="100% complete" /></td>
       <td><strong>Done:</strong> Hierarchical MUX/DEMUX, Decoders, Priority Encoders, 4-bit Ripple Carry Adder, 4-bit ALU.</td>
     </tr>
     <tr>
-      <td><strong>02 · Sequential RTL & SystemVerilog</strong><br /><sub>Active Focus</sub></td>
-      <td><img src="https://geps.dev" alt="85% complete" width="120" /></td>
-      <td><strong>Done:</strong> Flip-Flops, Johnson Counter, SISO Shift Register, Mealy/Moore 101 FSMs.<br /><strong>Next:</strong> Parameterized designs & SystemVerilog constructs.</td>
+      <td><strong>02 · Sequential RTL &amp; SystemVerilog</strong><br /><sub>Active Focus</sub></td>
+      <td><img src="https://img.shields.io/badge/85%25-In%20Progress-2563EB?style=flat-square" alt="85% complete" /></td>
+      <td><strong>Done:</strong> Flip-Flops, Johnson Counter, SISO Shift Register, Mealy/Moore 101 FSMs.<br /><strong>Next:</strong> Parameterized designs &amp; SystemVerilog constructs.</td>
     </tr>
     <tr>
-      <td><strong>03 · Verification & Cocotb</strong><br /><sub>Active Focus</sub></td>
-      <td><img src="https://geps.dev" alt="45% complete" width="120" /></td>
-      <td><strong>Done:</strong> Self-checking Verilog testbenches (512-vector exhaustive checks), Verilator linting, basic Cocotb.<br /><strong>Next:</strong> Scoreboards & constrained-random verification.</td>
+      <td><strong>03 · Verification &amp; Cocotb</strong><br /><sub>Active Focus</sub></td>
+      <td><img src="https://img.shields.io/badge/45%25-In%20Progress-2563EB?style=flat-square" alt="45% complete" /></td>
+      <td><strong>Done:</strong> Self-checking Verilog testbenches (512-vector exhaustive checks), Verilator linting, basic Cocotb.<br /><strong>Next:</strong> Scoreboards &amp; constrained-random verification.</td>
     </tr>
     <tr>
-      <td><strong>04 · Synthesis, STA & Physical Flow</strong></td>
-      <td><img src="https://geps.dev" alt="25% complete" width="120" /></td>
-      <td><strong>Done:</strong> Introductory 6-to-64 decoder RTL-to-GDSII run (Yosys + OpenROAD on Nangate45).<br /><strong>Next:</strong> Standalone synthesis, SDC constraints & OpenSTA reports.</td>
+      <td><strong>04 · Synthesis, STA &amp; Physical Flow</strong></td>
+      <td><img src="https://img.shields.io/badge/25%25-In%20Progress-D97706?style=flat-square" alt="25% complete" /></td>
+      <td><strong>Done:</strong> Introductory 6-to-64 decoder RTL-to-GDSII run (Yosys + OpenROAD on Nangate45).<br /><strong>Next:</strong> Standalone synthesis, SDC constraints &amp; OpenSTA reports.</td>
     </tr>
     <tr>
-      <td><strong>05 · Subsystems & Architecture</strong></td>
-      <td><img src="https://geps.dev" alt="10% complete" width="120" /></td>
+      <td><strong>05 · Subsystems &amp; Architecture</strong></td>
+      <td><img src="https://img.shields.io/badge/10%25-Early%20Stage-64748B?style=flat-square" alt="10% complete" /></td>
       <td><strong>Next:</strong> Synchronous/Async FIFO, UART/SPI controllers, APB interface, and RISC-V datapath blocks.</td>
     </tr>
   </tbody>
 </table>
 
-
-
 <sub>Optional later interests—embedded systems, PCB design, robotics, and computer vision—remain outside the primary RTL/ASIC roadmap.</sub>
+
 ---
 
 ## 💼 Target Roles

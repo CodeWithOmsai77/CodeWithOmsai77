@@ -170,7 +170,7 @@ I'm an engineering student focused on **RTL design, digital IC design, and ASIC 
     <tr>
       <td><strong>02 · Sequential RTL &amp; SystemVerilog</strong><br /><sub>Active Focus</sub></td>
       <td><img src="https://img.shields.io/badge/85%25-In%20Progress-2563EB?style=flat-square" alt="85% complete" /></td>
-      <td><strong>Done:</strong> Flip-Flops, Johnson Counter, SISO Shift Register, Mealy/Moore 101 FSMs.<br /><strong>Next:</strong> Parameterized designs &amp; SystemVerilog constructs.</td>
+      <td><strong>Done:</strong> Flip-Flops, Johnson Counter, SISO Shift Register, Mealy/Moore FSMs.<br /><strong>Next:</strong> Parameterized designs &amp; SystemVerilog constructs.</td>
     </tr>
     <tr>
       <td><strong>03 · Verification &amp; Cocotb</strong><br /><sub>Active Focus</sub></td>
@@ -180,7 +180,7 @@ I'm an engineering student focused on **RTL design, digital IC design, and ASIC 
     <tr>
       <td><strong>04 · Synthesis, STA &amp; Physical Flow</strong></td>
       <td><img src="https://img.shields.io/badge/25%25-In%20Progress-D97706?style=flat-square" alt="25% complete" /></td>
-      <td><strong>Done:</strong> Introductory 6-to-64 decoder RTL-to-GDSII run (Yosys + OpenROAD on Nangate45).<br /><strong>Next:</strong> Standalone synthesis, SDC constraints &amp; OpenSTA reports.</td>
+      <td><strong>Done:</strong> Introductory RTL-to-GDSII run (Yosys + OpenROAD on Nangate45).<br /><strong>Next:</strong> Standalone synthesis, SDC constraints &amp; OpenSTA reports.</td>
     </tr>
     <tr>
       <td><strong>05 · Subsystems &amp; Architecture</strong></td>

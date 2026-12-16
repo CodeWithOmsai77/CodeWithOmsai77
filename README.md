@@ -15,7 +15,7 @@
 <div align="center">
 
 <a href="./animated-banner/">
-  <img src="./assets/riscv-editor.svg" width="100%" alt="Animated RV32I-inspired SystemVerilog editor concept. Click to view the React source." />
+  <img src="./assets/riscv-editor.svg" width="760" alt="Animated RV32I-inspired SystemVerilog editor concept. Click to view the React source." />
 </a>
 
 <sub>RV32I SystemVerilog architecture animation · <a href="./animated-banner/">React source</a> · illustrative design concept</sub>

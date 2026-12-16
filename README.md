@@ -24,7 +24,11 @@
 
 ## What I Do
 
-I design digital hardware using **Verilog and SystemVerilog**, verify RTL behavior with **Verilator, Icarus Verilog and Cocotb**, and explore **RTL-to-GDSII** implementation using **Yosys and OpenROAD**.
+I'm an Electronics & Telecommunication Engineering student focused on **RTL design, functional verification and ASIC implementation**.
+
+I design combinational and sequential hardware using **Verilog and SystemVerilog**, develop self-checking testbenches, and debug RTL behavior using **Verilator, Icarus Verilog, Cocotb and GTKWave**.
+
+I also work with open-source **RTL-to-GDSII flows** using Yosys and OpenROAD, exploring logic synthesis, placement, routing and physical layout. My projects emphasize modular RTL, functional correctness and reproducible engineering workflows.
 
 ## Featured Work
 

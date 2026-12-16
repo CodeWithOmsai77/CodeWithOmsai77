@@ -88,12 +88,12 @@ I also work with open-source **RTL-to-GDSII flows** using Yosys and OpenROAD, ex
 
 <table>
 <tr>
-<td width="50%" valign="top"><strong>Understand Before Implementing</strong><p>I focus on understanding hardware architecture before writing RTL.</p></td>
-<td width="50%" valign="top"><strong>Design with Verification in Mind</strong><p>I validate functionality through testbenches, waveforms and systematic debugging.</p></td>
+<td width="50%" valign="top"><img src="./assets/mindset-1.svg" width="40" height="40" alt="" /><br /><strong>Understand Before Implementing</strong><p>I focus on understanding hardware architecture before writing RTL.</p></td>
+<td width="50%" valign="top"><img src="./assets/mindset-2.svg" width="40" height="40" alt="" /><br /><strong>Design with Verification in Mind</strong><p>I validate functionality through testbenches, waveforms and systematic debugging.</p></td>
 </tr>
 <tr>
-<td valign="top"><strong>Think Beyond RTL</strong><p>I explore how digital logic translates into physical silicon.</p></td>
-<td valign="top"><strong>Build with Purpose</strong><p>I prioritize functional correctness, modular architecture and practical engineering experience.</p></td>
+<td valign="top"><img src="./assets/mindset-3.svg" width="40" height="40" alt="" /><br /><strong>Think Beyond RTL</strong><p>I explore how digital logic translates into physical silicon.</p></td>
+<td valign="top"><img src="./assets/mindset-4.svg" width="40" height="40" alt="" /><br /><strong>Build with Purpose</strong><p>I prioritize functional correctness, modular architecture and practical engineering experience.</p></td>
 </tr>
 </table>
 

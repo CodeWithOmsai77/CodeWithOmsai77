@@ -6,8 +6,6 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Design+RTL.+Verify+Behavior.+Debug+with+Evidence.;SystemVerilog+%7C+Verilator+%7C+Cocotb;From+Truth+Tables+to+Physical+Design" alt="RTL design learning tagline" />
 
-<a href="https://github.com/CodeWithOmsai77"><img src="https://img.shields.io/badge/GitHub-CodeWithOmsai77-111827?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-<a href="https://www.linkedin.com/in/omsai-dasari-b18b55381"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 </div>
 
@@ -77,6 +75,18 @@ I design digital hardware using **Verilog and SystemVerilog**, verify RTL behavi
 
 ---
 
+
+## Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/CodeWithOmsai77"><img src="https://img.shields.io/badge/GitHub-CodeWithOmsai77-111827?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
+<a href="https://www.linkedin.com/in/omsai-dasari-b18b55381"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://codewithomsai77.github.io/Omsai-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+
+</div>
+
+---
 
 <div align="center">
   <sub>⭐ Real skills. Tested designs. Honest progress. Consistent growth.</sub>

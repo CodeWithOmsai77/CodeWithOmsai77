@@ -84,6 +84,21 @@ I also work with open-source **RTL-to-GDSII flows** using Yosys and OpenROAD, ex
 ---
 
 
+## Engineering Mindset
+
+<table>
+<tr>
+<td width="50%" valign="top"><strong>Understand Before Implementing</strong><p>I focus on understanding hardware architecture before writing RTL.</p></td>
+<td width="50%" valign="top"><strong>Design with Verification in Mind</strong><p>I validate functionality through testbenches, waveforms and systematic debugging.</p></td>
+</tr>
+<tr>
+<td valign="top"><strong>Think Beyond RTL</strong><p>I explore how digital logic translates into physical silicon.</p></td>
+<td valign="top"><strong>Build with Purpose</strong><p>I prioritize functional correctness, modular architecture and practical engineering experience.</p></td>
+</tr>
+</table>
+
+---
+
 ## Connect With Me
 
 <a href="https://codewithomsai77.github.io/Omsai-Portfolio/"><img src="./assets/connect-portfolio.svg" alt="Portfolio" /></a>

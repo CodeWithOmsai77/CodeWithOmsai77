@@ -33,13 +33,11 @@ I design digital hardware using **Verilog and SystemVerilog**, verify RTL behavi
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/CodeWithOmsai77/RTL-to-GDSII-Projects"><img src="https://raw.githubusercontent.com/CodeWithOmsai77/RTL-to-GDSII-Projects/main/Workflow/03_JK_FF/JK_FF_layout.png" width="100%" alt="OpenROAD JK flip-flop physical layout from RTL-to-GDSII projects"/></a>
   <h3><a href="https://github.com/CodeWithOmsai77/RTL-to-GDSII-Projects">RTL-to-GDSII Projects</a></h3>
   <p>Digital hardware from RTL simulation to synthesis and physical layout.</p>
   <sub>SystemVerilog · Yosys · OpenROAD · Nangate45</sub>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/CodeWithOmsai77/Verilog-Fundamentals"><img src="https://raw.githubusercontent.com/CodeWithOmsai77/Verilog-Fundamentals/main/RTL_Design/Combinational/ALU/images/alu_gtkwave.png" width="100%" alt="GTKWave simulation waveform from the Verilog ALU project"/></a>
   <h3><a href="https://github.com/CodeWithOmsai77/Verilog-Fundamentals">Verilog Fundamentals</a></h3>
   <p>Combinational and sequential RTL, FSMs and simulation workflows.</p>
   <sub>Verilog · Verilator · Icarus Verilog · GTKWave</sub>
@@ -47,13 +45,11 @@ I design digital hardware using **Verilog and SystemVerilog**, verify RTL behavi
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges"><img src="https://raw.githubusercontent.com/CodeWithOmsai77/50-RTL-Design-Challenges/main/50_RTL_Designs/07_Encoder_8to3_with_Invalid_Input_Flag/images/Screenshot%202026-12-15%20111902.png" width="100%" alt="RTL encoder verification screenshot from 50 RTL Design Challenges"/></a>
   <h3><a href="https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges">50 RTL Design Challenges</a></h3>
   <p>Specification-driven RTL design and self-checking testbenches.</p>
   <sub>RTL Design · Functional Verification · Debugging</sub>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/CodeWithOmsai77/Python-Programming"><img src="./assets/python-expense-preview.svg" width="100%" alt="Curated source-code preview based on a Python expense tracker project"/></a>
   <h3><a href="https://github.com/CodeWithOmsai77/Python-Programming">Python Programming</a></h3>
   <p>Practical Python projects, file handling and problem solving.</p>
   <sub>Python · OOP · JSON · Automation</sub>

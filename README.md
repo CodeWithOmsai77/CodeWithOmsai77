@@ -61,21 +61,25 @@ I also work with open-source **RTL-to-GDSII flows** using Yosys and OpenROAD, ex
 
 ## Tools & Technologies
 
-**HDL & Design**
-
-![Verilog](https://img.shields.io/badge/Verilog-FF4B4B?style=flat-square) ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-6A5ACD?style=flat-square) ![Combinational RTL](https://img.shields.io/badge/Combinational%20RTL-2563EB?style=flat-square) ![Sequential RTL](https://img.shields.io/badge/Sequential%20RTL-7C3AED?style=flat-square)
-
-**Verification & Simulation**
-
-![Verilator](https://img.shields.io/badge/Verilator-5C4EE5?style=flat-square) ![Cocotb](https://img.shields.io/badge/Cocotb-24A148?style=flat-square) ![Icarus Verilog](https://img.shields.io/badge/Icarus%20Verilog-2563EB?style=flat-square) ![GTKWave](https://img.shields.io/badge/GTKWave-F59E0B?style=flat-square)
-
-**Synthesis & Physical Design**
-
-![Yosys](https://img.shields.io/badge/Yosys-CC0000?style=flat-square) ![OpenROAD ORFS](https://img.shields.io/badge/OpenROAD%20ORFS-008CBA?style=flat-square) ![Nangate45](https://img.shields.io/badge/Nangate45-64748B?style=flat-square) ![Xilinx Vivado](https://img.shields.io/badge/Xilinx%20Vivado-E01F27?style=flat-square)
-
-**Software & Environment**
-
-![Linux WSL2](https://img.shields.io/badge/Linux%20WSL2-FCC624?style=flat-square&logo=linux&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![GNU Make](https://img.shields.io/badge/GNU%20Make-A42E2B?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<table>
+<tr>
+<td width="62%" valign="top">
+<p><strong>HDL & Design</strong></p>
+<p><img alt="Verilog" src="https://img.shields.io/badge/Verilog-FF4B4B?style=flat-square" /> <img alt="SystemVerilog" src="https://img.shields.io/badge/SystemVerilog-6A5ACD?style=flat-square" /> <img alt="Combinational RTL" src="https://img.shields.io/badge/Combinational%20RTL-2563EB?style=flat-square" /> <img alt="Sequential RTL" src="https://img.shields.io/badge/Sequential%20RTL-7C3AED?style=flat-square" /></p>
+<p><strong>Verification & Simulation</strong></p>
+<p><img alt="Verilator" src="https://img.shields.io/badge/Verilator-5C4EE5?style=flat-square" /> <img alt="Cocotb" src="https://img.shields.io/badge/Cocotb-24A148?style=flat-square" /> <img alt="Icarus Verilog" src="https://img.shields.io/badge/Icarus%20Verilog-2563EB?style=flat-square" /> <img alt="GTKWave" src="https://img.shields.io/badge/GTKWave-F59E0B?style=flat-square" /></p>
+<p><strong>Synthesis & Physical Design</strong></p>
+<p><img alt="Yosys" src="https://img.shields.io/badge/Yosys-CC0000?style=flat-square" /> <img alt="OpenROAD ORFS" src="https://img.shields.io/badge/OpenROAD%20ORFS-008CBA?style=flat-square" /> <img alt="Nangate45" src="https://img.shields.io/badge/Nangate45-64748B?style=flat-square" /> <img alt="Xilinx Vivado" src="https://img.shields.io/badge/Xilinx%20Vivado-E01F27?style=flat-square" /></p>
+<p><strong>Software & Environment</strong></p>
+<p><img alt="Linux WSL2" src="https://img.shields.io/badge/Linux%20WSL2-FCC624?style=flat-square&logo=linux&logoColor=black" /> <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" /> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img alt="GNU Make" src="https://img.shields.io/badge/GNU%20Make-A42E2B?style=flat-square" /> <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /></p>
+</td>
+<td width="38%" align="center" valign="middle">
+<a href="https://github.com/CodeWithOmsai77/Verilog-Fundamentals"><img src="./assets/alu-demo.svg" width="340" alt="Animated four-bit ALU demonstration" /></a>
+<br />
+<sub>Digital hardware · ALU behavior demo</sub>
+</td>
+</tr>
+</table>
 
 ---
 

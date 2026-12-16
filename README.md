@@ -78,13 +78,9 @@ I design digital hardware using **Verilog and SystemVerilog**, verify RTL behavi
 
 ## Connect With Me
 
-<div align="center">
-
-<a href="https://github.com/CodeWithOmsai77"><img src="https://img.shields.io/badge/GitHub-CodeWithOmsai77-111827?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-<a href="https://www.linkedin.com/in/omsai-dasari-b18b55381"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://codewithomsai77.github.io/Omsai-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-
-</div>
+<a href="https://codewithomsai77.github.io/Omsai-Portfolio/"><img src="./assets/connect-portfolio.svg" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/omsai-dasari-b18b55381"><img src="./assets/connect-linkedin.svg" alt="LinkedIn" /></a>
+<a href="mailto:omsaidasari29@gmail.com"><img src="./assets/connect-email.svg" alt="Email" /></a>
 
 ---
 

@@ -57,6 +57,12 @@ I also work with open-source **RTL-to-GDSII flows** using Yosys and OpenROAD, ex
   <sub>Python · OOP · JSON · Automation</sub>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+  <strong><a href="https://github.com/CodeWithOmsai77/PCB-Vision-Inspector">PCB Vision Inspector</a></strong> — YOLO11n-based PCB defect detection. <a href="https://codewithomsai77.github.io/PCB-Vision-Inspector/">Web App</a><br />
+  <sub>Python · PyTorch · FastAPI · Computer Vision</sub>
+</td>
+</tr>
 </table>
 
 ## Tools & Technologies

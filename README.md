@@ -30,6 +30,8 @@ I design combinational and sequential hardware using **Verilog and SystemVerilog
 
 I also work with open-source **RTL-to-GDSII flows** using Yosys and OpenROAD, exploring logic synthesis, placement, routing and physical layout. My projects emphasize modular RTL, functional correctness and reproducible engineering workflows.
 
+**Current focus:** Complete the remaining beginner RTL challenges (18–20), then deepen digital-electronics timing and SystemVerilog verification before intermediate designs. Project completion and review status are documented separately.
+
 ## Featured Work
 
 <table>
@@ -48,7 +50,7 @@ I also work with open-source **RTL-to-GDSII flows** using Yosys and OpenROAD, ex
 <tr>
 <td width="50%" valign="top">
   <h3><a href="https://github.com/CodeWithOmsai77/50-RTL-Design-Challenges">50 RTL Design Challenges</a></h3>
-  <p>Specification-driven RTL design and self-checking testbenches.</p>
+  <p>17 beginner project folders committed; specification-driven RTL and self-checking testbenches. <a href="https://codewithomsai77.github.io/50-RTL-Design-Challenges/waveform-viewer/">Interactive waveforms</a>.</p>
   <sub>RTL Design · Functional Verification · Debugging</sub>
 </td>
 <td width="50%" valign="top">
